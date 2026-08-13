@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dots and Boxes</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="dab.css">
+</head>
+
+<body>
+  
+  <div class="mainBg">
+    
+    <div class="scoreBoardCont">
+      <div class="boardCard">
+        
+        <!-- PLAYER 1 - CARD -->
+        <div class="p1Card p1Theme">
+          
+          <div class="display">
+            <i class="fa-solid fa-user icEdit p1Ic"></i>
+          </div>
+          
+          <div class="status">
+            <div id="p1Name">Player 1</div>
+            <div class="pScoreBox">score:
+              <span class="p1Score">0</span>
+            </div>
+          </div>
+          
+        </div>
+        
+        <!-- PLAYER 2 - CARD -->
+        <div class="p2Card p2Theme">
+          
+          <div class="status">
+            <div id="p2Name">Player 2</div>
+            <div class="pScoreBox">score:
+              <span class="p2Score">0</span>
+            </div>
+          </div>
+          
+          <div class="display">
+            <i class="fa-solid fa-user icEdit p2Ic"></i>
+          </div>
+          
+        </div>
+        
+        <!-- VS tag -->
+        <div class="vsTag">vs</div>
+        
+        <!-- TOTAL TAG -->
+        <div class="totalTag">
+          <span class="boxMarked">0</span>/25
+        </div>
+        
+        <!-- Player 1 Turn Indication -->
+        <div class="p1TurnIndication visible">Your Turn</div>
+        <!-- Player 1 Turn Indication -->
+        <div class="p2TurnIndication">Your Turn</div>
+      </div>
+    </div>
+    
+    <div class="boardContainer">
+      
+    </div>
+    
+    <div>Game Made by @adnan_jahangir54 (insta)</div>
+    
+  </div>
+  
+  <!-- GAME FINISH MENU -->
+  <div class="winnerBg">
+    <div class="winnerPopup">
+      
+      <h2 class="finishTitle">Game Finished ⌛</h2>
+      
+      <div class="cup init">🏆</div>
+      
+      <div class="winnerGrid">
+        
+        <!-- Player 1 ball div -->
+        <div class="clrBall p1clr init">
+          <div id="p1Ball"></div>
+        </div>
+        
+        <!-- Player 2 ball div  -->
+        <div class="clrBall p2clr init">
+          <div id="p2Ball"></div>
+        </div>
+        
+        <div class="winnerPlate init">
+          <span id="winP1">-</span>
+        </div>
+        
+        <div class="winnerPlate init">
+          <span id="winP2">-</span>
+        </div>
+        
+        <div class="winnerPlate init">
+          Score:
+          <span class="p1Score">-</span>
+        </div>
+        
+        <div class="winnerPlate init">
+          Score:
+          <span class="p2Score">-</span>
+        </div>
+        
+      </div>
+      
+      <div class="btnCont">
+        <button class="replay finalBtns init" type="submit">Replay</button>
+        <button class="exit finalBtns init" type="submit">Exit</button>
+      </div>
+      
+    </div>
+  </div>
+  
+  <div class="loadingScreen">
+    <span>Loading...</span>
+  </div>
+  
+  <script src="dab.js"></script>
+</body>
+
+</html>
